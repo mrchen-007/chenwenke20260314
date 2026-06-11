@@ -1,0 +1,182 @@
+========================================
+IndieDiscover - UI Design Prompts
+========================================
+Chinese Indie Developer Product Discovery Platform
+========================================
+
+
+--- Prompt 1: Homepage / Product Discovery Feed ---
+
+Design a modern product discovery homepage for a Chinese indie developer platform called "IndieDiscover". 
+The page features a daily product ranking list similar to Product Hunt. 
+
+Layout:
+- Sticky top navigation bar with logo "IndieDiscover", links (Products, Tags, Search), and user avatar/login button
+- Hero section with headline "发现下一个改变世界的产品" and a submit product CTA button
+- Main content: vertical product card list, each card showing:
+  - Rank number (#1, #2, #3...)
+  - Product logo/thumbnail (48x48)
+  - Product name + one-line tagline
+  - Tag badges (pill shape, light gray)
+  - Upvote button on the right (arrow icon + vote count)
+- Sidebar: trending tags cloud, "About" section
+- Responsive: single column on mobile, two columns on desktop
+
+Style: Clean, minimal, white background, subtle borders, accent color #3B82F6 (blue). 
+Chinese text throughout. Dark mode support.
+
+
+--- Prompt 2: Product Detail Page ---
+
+Design a product detail page for an indie developer product discovery platform.
+
+Layout:
+- Breadcrumb: Home > Products > [Product Name]
+- Two-column layout:
+  - Left (main): 
+    - Product header: large logo, product name, tagline, tag badges
+    - Description section with rich text content
+    - Comment section with nested replies (max 2 levels)
+    - Comment input box with basic formatting toolbar (bold, italic, code)
+  - Right (sidebar):
+    - Upvote button (large, prominent)
+    - "Visit Website" CTA button
+    - Developer info card: avatar, name, product count, total votes
+    - Related products list
+
+Style: Clean card-based layout, generous whitespace, readable typography.
+Comments show avatar, name, timestamp, and reply button.
+
+
+--- Prompt 3: Product Submission Form ---
+
+Design a product submission form page for indie developers.
+
+Layout:
+- Centered card container (max-width 640px)
+- Page title: "提交产品"
+- Form fields:
+  - Product name (text input, required)
+  - One-line tagline (text input, max 200 chars, required)
+  - Website URL (url input, required)
+  - Description (textarea, optional, 5 rows)
+  - Tag selection (grid of pill-shaped tags, multi-select up to 5, selected state = filled blue)
+- Submit button at bottom (full width)
+- Help text under each field
+
+Style: Clean form design, clear labels, subtle input borders, focus states with blue ring.
+Validation errors shown in red below each field.
+
+
+--- Prompt 4: Search Page ---
+
+Design a search results page for a product discovery platform.
+
+Layout:
+- Large search input at top with search icon, placeholder "搜索产品名称、简介..."
+- Results count text: "找到 X 个与'关键词'相关的产品"
+- Below: same product card list as homepage
+- Empty state: illustration + "未找到相关产品" message
+
+Style: Same card design as homepage. Search input has prominent size with subtle shadow.
+300ms debounce on search (visual: show loading skeleton while searching).
+
+
+--- Prompt 5: User Profile Page ---
+
+Design a user profile page for an indie developer.
+
+Layout:
+- Profile header: large avatar (80x80), display name, @username, bio text
+- Stats row: "X 个产品 | Y 票 | Z 积分"
+- Below: "发布的产品" section with product card list (same style as homepage)
+- Empty state if no products
+
+Style: Clean profile layout, avatar with subtle border, stats in muted text color.
+
+
+--- Prompt 6: Tag Page ---
+
+Design a tag/topic page showing all products under a specific tag.
+
+Layout:
+- Tag header: "#TagName" large heading, product count subtitle
+- Product card list (same style as homepage, ranked by votes)
+- Empty state if no products
+
+Style: Same visual language as homepage. Tag name prominently displayed.
+
+
+--- Prompt 7: Admin Dashboard ---
+
+Design an admin dashboard for managing the platform.
+
+Layout:
+- Admin header: "管理后台" title
+- Tab navigation: 概览 | 产品管理 | 评论管理 | 用户管理
+- Overview tab: 4 stat cards in a row (users, products, comments, votes) with large numbers
+- Products tab: table with columns (Title, Author, Status, Votes, Actions)
+  - Actions: Hide/Restore toggle, Delete button
+- Comments tab: table with columns (Content, Author, Product, Actions)
+- Users tab: table with columns (User, Email, Role, Products, Comments, Actions)
+  - Role badges: ADMIN=blue, USER=green, BANNED=red
+
+Style: Clean data table design, alternating row colors, action buttons as ghost style.
+
+
+--- Prompt 8: Login / Signup Pages ---
+
+Design login and signup pages for the platform.
+
+Layout:
+- Centered card (max-width 400px)
+- Logo at top
+- Login: email input, password input, "登录" button, "忘记密码?" link, "没有账号? 去注册" link
+- Signup: name input, email input, password input, confirm password, "注册" button, "已有账号? 去登录" link
+- OAuth section: "或使用以下方式登录" divider, Google login button
+
+Style: Clean auth forms, subtle card shadow, blue primary button, clear error states.
+
+
+--- Prompt 9: Navigation Bar ---
+
+Design a responsive navigation bar for a product discovery platform.
+
+Desktop:
+- Left: Logo "IndieDiscover" (bold, 18px)
+- Center: nav links (产品, 标签, 搜索)
+- Right: "提交产品" button + user avatar dropdown (or "登录" button if not logged in)
+
+Mobile:
+- Logo left, hamburger menu right
+- Slide-out drawer with all nav links + user menu
+
+Style: Sticky top, white background with subtle bottom border, backdrop blur effect.
+Height: 56px (h-14).
+
+
+--- Prompt 10: Global Design System ---
+
+Design a cohesive design system for a Chinese indie developer product discovery platform.
+
+Colors:
+- Primary: #3B82F6 (blue-500)
+- Background: #FFFFFF / #F9FAFB (light) / #111827 (dark)
+- Text: #111827 (primary) / #6B7280 (muted)
+- Border: #E5E7EB
+- Success: #10B981, Error: #EF4444
+
+Typography:
+- Headings: Geist Sans, bold
+- Body: Geist Sans, regular, 14px
+- Monospace: Geist Mono (for code blocks)
+
+Components:
+- Buttons: primary (filled blue), secondary (outline), ghost, destructive
+- Cards: 1px border, 8px radius, subtle hover shadow
+- Badges: pill shape, light gray default, blue for selected
+- Inputs: 1px border, 6px radius, blue focus ring
+- Avatars: circular, fallback with first character
+
+Spacing: 4px base unit, 16px container padding, 24px section gaps.
+Border radius: 6px (sm), 8px (md), 12px (lg).
