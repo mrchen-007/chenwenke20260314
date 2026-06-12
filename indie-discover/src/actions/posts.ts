@@ -94,7 +94,10 @@ export async function updatePost(
     return { error: { _form: ["请先登录"] } }
   }
 
-  const post = await prisma.post.findUnique({ where: { id: postId } })
+  const post = await prisma.post.findUnique({
+    where: { id: postId },
+    select: { slug: true, authorId: true }
+  })
   if (!post || post.authorId !== session.user.id) {
     return { error: { _form: ["无权编辑此产品"] } }
   }
